@@ -1,4 +1,4 @@
-DATABASE_URL:=postgres://postgres:foobarbaz@localhost:5432/postgres
+DATABASE_URL:=postgres://postgres:postgres@localhost:5432/postgres
 
 .PHONY: run-postgres
 run-postgres:
